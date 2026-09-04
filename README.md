@@ -1,11 +1,8 @@
 ## Hi there 👋
 
-<!--
-**sanjurathodnenavath2007/sanjurathodnenavath2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE student at Neil Gogte Institute of Technology, Hyderabad (Class of 2029)
 
-Here are some ideas to get you started:
-
-- 🔭 I'm currently working on: ProjectForge, a student project discovery platform
+- 🔭 I'm currently working on: **ProjectForge**, a student project discovery platform
 - 🌱 I'm currently learning: Data Analytics, GenAI tools, and Web Development
-- 📊 Certified in: Deloitte Data Analytics Job Simulation & Tata GenAI Powered Data Analytics Job Simulation (Forage)
+- 📊 Certified in: Deloitte Data Analytics Job Simulation, Tata GenAI Powered Data Analytics Job Simulation (Forage), and be10x AI Tools & Claude Workshop
 - 📫 Reach me at: sanjurathodnenavath@gmail.com
